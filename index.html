@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Phishing Awareness — Vennela Sharma</title>
+
+    <!-- Font + icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="project-header">
+      <div class="header-content">
+        <div class="logo-area">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png"
+            alt="Lock Icon"
+            class="header-icon"
+          />
+          <h1>Phishing Awareness</h1>
+        </div>
+        <p class="tagline">Learn how to spot scams before they spot you.</p>
+      </div>
+    </header>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="/">Vennela</a>
+        <nav class="nav">
+          <a href="#what">Hva er phishing</a>
+          <a href="#examples">Eksempler</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#checklist">Sjekkliste</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="hero section">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Phishing Awareness</h1>
+            <p>
+              Lær å kjenne igjen falske e-poster og tekstmeldinger. Nettangrep
+              starter ofte med en enkel e-post — bli tryggere i dag.
+            </p>
+            <div class="hero-ctas">
+              <a href="#quiz" class="btn primary">Ta quiz (2 min)</a>
+              <a href="#checklist" class="btn ghost">Last ned sjekkliste</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="card sample-email">
+              <div class="card-header">Eksempel: mistenkelig e-post</div>
+              <div class="card-body">
+                <p><strong>Fra:</strong> support@bank-secure.com</p>
+                <p>
+                  <strong>Emne:</strong> Viktig: Bekreft konto innen 24 timer
+                </p>
+                <p>
+                  Hei, vi har oppdaget uvanlig aktivitet. Klikk her for å
+                  verifisere: <a href="#">https://verify-now.example</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT -->
+      <section id="what" class="section">
+        <div class="container">
+          <h2>Hva er phishing?</h2>
+          <p>
+            Phishing er et angrep hvor svindlere forsøker å lure deg til å gi
+            fra deg sensitiv informasjon, som passord, bankinformasjon eller
+            personlig data, ofte ved hjelp av falske e-poster, SMS eller
+            nettsider som ser ekte ut.
+          </p>
+
+          <div class="cards-grid">
+            <article class="info-card">
+              <h3>Hvordan fungerer det?</h3>
+              <p>
+                Angriperen sender en falsk e-post som etterligner en kjent
+                aktør. Målet er å få deg til å klikke en lenke eller oppgi
+                informasjon.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3>Hva er målet?</h3>
+              <p>
+                Å stjele legitimasjon, initiere betalinger eller få tilgang til
+                bedriftsnettverk.
+              </p>
+            </article>
+
+            <article class="info-card">
+              <h3>Hvorfor det funker</h3>
+              <p>
+                Frykt, tidsbegrensning og troverdige avsendere gjør at folk
+                handler raskt uten å tenke kritisk.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXAMPLES -->
+      <section id="examples" class="section alt">
+        <div class="container">
+          <h2>Typiske tegn på phishing</h2>
+          <ul class="examples-list">
+            <li>
+              <strong>Uventet avsender:</strong> e-post fra ukjent eller
+              mistenkelig domene.
+            </li>
+            <li>
+              <strong>Lenker som skjuler URL:</strong> lenker med rare domener
+              eller omdirigeringer.
+            </li>
+            <li>
+              <strong>Språkfeil og dårlig formatering:</strong> ofte et tegn på
+              masseutsendelser.
+            </li>
+            <li>
+              <strong>Følelsesmessig press:</strong> «Bekreft nå», «konto
+              stengt», «siste sjanse».
+            </li>
+            <li>
+              <strong>Vedlegg med ukjent filtype:</strong> .exe, .scr eller
+              andre kjørbare filer.
+            </li>
+          </ul>
+
+          <h3>Reelle eksempler (anonymisert)</h3>
+          <div class="example-grid">
+            <div class="example-card">
+              <p class="meta">Emne: Kontooppdatering</p>
+              <p>
+                «Klikk her for å oppdatere betalingsinformasjon» — men lenken
+                leder til et ukjent domene.
+              </p>
+            </div>
+
+            <div class="example-card">
+              <p class="meta">Emne: Pakkelevering</p>
+              <p>
+                «Vi prøvde å levere pakken din» — vedlegg inneholder et dokument
+                som krever makroer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ -->
+      <section id="quiz" class="section">
+        <div class="container">
+          <h2>Quiz: Er dette phishing?</h2>
+          <p>
+            Velg riktig svar. Du får umiddelbar forklaring etter hvert spørsmål.
+          </p>
+
+          <div id="quiz-container" class="quiz">
+            <!-- Questions inserted by JS -->
+          </div>
+
+          <div id="quiz-result" class="quiz-result" aria-live="polite" hidden>
+            <p id="result-text"></p>
+            <button id="quiz-restart" class="btn">Prøv igjen</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHECKLIST -->
+      <section id="checklist" class="section alt">
+        <div class="container">
+          <h2>Sjekkliste:</h2>
+          <ol class="checklist">
+            <li>
+              Sjekk avsenderens e-postadresse nøye (ikke bare avsendernavn).
+            </li>
+            <li>Hold musepekeren over lenken for å se destinasjons-URL.</li>
+            <li>
+              Logg inn via tjenestens offisielle nettside, ikke via
+              e-postlenker.
+            </li>
+            <li>Ikke åpne vedlegg fra ukjente avsendere.</li>
+            <li>Aktiver tofaktorautentisering (2FA) der det er mulig.</li>
+          </ol>
+
+          <div class="download-row">
+            <a href="phishing_guide.pdf" class="btn primary" download>
+              <i class="fa-solid fa-file-arrow-down"></i> Last ned guide (PDF)
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Laget av Vennela Sharma — All rights reserved. © 2025</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
