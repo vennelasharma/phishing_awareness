@@ -1,43 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="no">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Phishing Awareness — Vennela Sharma</title>
-
-    <!-- Font + icons -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="project-header">
-      <div class="header-content">
-        <div class="logo-area">
-          <img
-            src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png"
-            alt="Lock Icon"
-            class="header-icon"
-          />
-          <h1>Phishing Awareness</h1>
-        </div>
-        <p class="tagline">Learn how to spot scams before they spot you.</p>
-      </div>
-    </header>
-
+    <!-- NAV -->
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="/">Vennela</a>
+        <a class="logo" href="/">V.S</a>
         <nav class="nav">
           <a href="#what">Hva er phishing</a>
-          <a href="#examples">Eksempler</a>
+          <a href="#examples">Tegn</a>
           <a href="#quiz">Quiz</a>
           <a href="#checklist">Sjekkliste</a>
         </nav>
@@ -46,119 +30,169 @@
 
     <main>
       <!-- HERO -->
-      <section id="hero" class="hero section">
+      <section id="hero" class="hero">
+        <div class="hero-bg-lines" aria-hidden="true"></div>
         <div class="container hero-inner">
           <div class="hero-text">
-            <h1>Phishing Awareness</h1>
+            <span class="hero-badge">Sikkerhetsbevissthet</span>
+            <h1>Lær å kjenne igjen phishing — <em>før det er for sent.</em></h1>
             <p>
-              Lær å kjenne igjen falske e-poster og tekstmeldinger. Nettangrep
-              starter ofte med en enkel e-post — bli tryggere i dag.
+              Nettangrep starter som regel med én e-post. Det tar bare sekunder
+              å bli lurt, men noen minutter å lære deg å unngå det.
             </p>
             <div class="hero-ctas">
-              <a href="#quiz" class="btn primary">Ta quiz (2 min)</a>
-              <a href="#checklist" class="btn ghost">Last ned sjekkliste</a>
+              <a href="#quiz" class="btn primary">Ta quizen &rarr;</a>
+              <a href="#checklist" class="btn ghost">Se sjekklisten</a>
             </div>
           </div>
           <div class="hero-visual">
-            <div class="card sample-email">
-              <div class="card-header">Eksempel: mistenkelig e-post</div>
-              <div class="card-body">
-                <p><strong>Fra:</strong> support@bank-secure.com</p>
-                <p>
-                  <strong>Emne:</strong> Viktig: Bekreft konto innen 24 timer
+            <div class="fake-email-card">
+              <div class="email-topbar">
+                <span class="dot red"></span><span class="dot yellow"></span
+                ><span class="dot green"></span>
+                <span class="email-label">Innboks</span>
+              </div>
+              <div class="email-body">
+                <p class="email-field">
+                  <span>Fra:</span> support@bank-secure-verify.com
                 </p>
-                <p>
-                  Hei, vi har oppdaget uvanlig aktivitet. Klikk her for å
-                  verifisere: <a href="#">https://verify-now.example</a>
+                <p class="email-field">
+                  <span>Emne:</span> ⚠️ Bekreft kontoen din innen 24 timer
                 </p>
+                <hr />
+                <p>
+                  Hei, vi har oppdaget uvanlig aktivitet på kontoen din. Klikk
+                  lenken nedenfor straks:
+                </p>
+                <a class="email-link" href="#"
+                  >https://verify-now-bank.example.net/login</a
+                >
+                <div class="warning-badge">
+                  <i class="fa-solid fa-triangle-exclamation"></i> Mistenkelig
+                  lenke
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- WHAT -->
+      <!-- WHAT IS PHISHING -->
       <section id="what" class="section">
         <div class="container">
+          <div class="section-label">Grunnleggende</div>
           <h2>Hva er phishing?</h2>
-          <p>
-            Phishing er et angrep hvor svindlere forsøker å lure deg til å gi
-            fra deg sensitiv informasjon, som passord, bankinformasjon eller
-            personlig data, ofte ved hjelp av falske e-poster, SMS eller
-            nettsider som ser ekte ut.
+          <p class="section-intro">
+            Phishing er en form for sosial manipulasjon der angripere utgir seg
+            for å være pålitelige aktører for å stjele sensitiv informasjon —
+            som passord, kortdetaljer eller tilgang til bedriftsnettverk.
           </p>
 
           <div class="cards-grid">
             <article class="info-card">
+              <div class="card-icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+              </div>
               <h3>Hvordan fungerer det?</h3>
               <p>
-                Angriperen sender en falsk e-post som etterligner en kjent
-                aktør. Målet er å få deg til å klikke en lenke eller oppgi
-                informasjon.
+                Du mottar en falsk e-post eller SMS som etterligner en bank,
+                nettbutikk eller kollega. Målet er å få deg til å klikke en
+                lenke eller dele informasjon.
               </p>
             </article>
-
             <article class="info-card">
+              <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
               <h3>Hva er målet?</h3>
               <p>
-                Å stjele legitimasjon, initiere betalinger eller få tilgang til
-                bedriftsnettverk.
+                Å stjele innloggingsdetaljer, initiere overføringer eller få
+                fotfeste i bedriftens nettverk for videre angrep.
               </p>
             </article>
-
             <article class="info-card">
-              <h3>Hvorfor det funker</h3>
+              <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>Hvorfor det virker</h3>
               <p>
-                Frykt, tidsbegrensning og troverdige avsendere gjør at folk
-                handler raskt uten å tenke kritisk.
+                Tidspress, frykt og troverdige avsendere gjør at folk handler
+                raskt uten å tenke seg om. Det er psykologi, ikke teknikk, som
+                er våpenet.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- EXAMPLES -->
+      <!-- EXAMPLES / SIGNS -->
       <section id="examples" class="section alt">
         <div class="container">
+          <div class="section-label">Advarselstegn</div>
           <h2>Typiske tegn på phishing</h2>
-          <ul class="examples-list">
+
+          <ul class="signs-list">
             <li>
-              <strong>Uventet avsender:</strong> e-post fra ukjent eller
-              mistenkelig domene.
+              <span class="sign-icon"><i class="fa-solid fa-at"></i></span>
+              <div>
+                <strong>Mistenkelig avsenderadresse</strong><br />Sjekk selve
+                e-postadressen — ikke bare avsendernavnet. «PayPal» kan faktisk
+                sende fra «paypal-support@random.ru».
+              </div>
             </li>
             <li>
-              <strong>Lenker som skjuler URL:</strong> lenker med rare domener
-              eller omdirigeringer.
+              <span class="sign-icon"><i class="fa-solid fa-link"></i></span>
+              <div>
+                <strong>Lenker med feil domene</strong><br />Hold musepekeren
+                over lenken. Er destinasjonen noe som «verify-now.example.net» i
+                stedet for den ekte nettsiden?
+              </div>
             </li>
             <li>
-              <strong>Språkfeil og dårlig formatering:</strong> ofte et tegn på
-              masseutsendelser.
+              <span class="sign-icon"><i class="fa-solid fa-clock"></i></span>
+              <div>
+                <strong>Kunstig hastverk</strong><br />«Bekreft innen 24 timer»
+                eller «konto stengt» er klassiske pressetaktikker for å hindre
+                deg i å tenke klart.
+              </div>
             </li>
             <li>
-              <strong>Følelsesmessig press:</strong> «Bekreft nå», «konto
-              stengt», «siste sjanse».
+              <span class="sign-icon"
+                ><i class="fa-solid fa-spell-check"></i
+              ></span>
+              <div>
+                <strong>Grammatikkfeil og rart språk</strong><br />Mange
+                phishing-meldinger er maskinoversatt og inneholder unaturlige
+                setninger eller merkverdige formuleringer.
+              </div>
             </li>
             <li>
-              <strong>Vedlegg med ukjent filtype:</strong> .exe, .scr eller
-              andre kjørbare filer.
+              <span class="sign-icon"
+                ><i class="fa-solid fa-file-circle-exclamation"></i
+              ></span>
+              <div>
+                <strong>Vedlegg med makroer eller .exe</strong><br />Dokumenter
+                som ber deg «aktivere makroer for å lese innholdet» er et
+                klassisk triks for å kjøre ondsinnet kode.
+              </div>
             </li>
           </ul>
 
-          <h3>Reelle eksempler (anonymisert)</h3>
+          <h3 style="margin-top: 2.5rem">Eksempler fra virkeligheten</h3>
           <div class="example-grid">
             <div class="example-card">
-              <p class="meta">Emne: Kontooppdatering</p>
+              <p class="meta">
+                <i class="fa-solid fa-envelope"></i> «Kontooppdatering»
+              </p>
               <p>
                 «Klikk her for å oppdatere betalingsinformasjon» — men lenken
-                leder til et ukjent domene.
+                peker på et ukjent domene uten noen tilknytning til banken.
               </p>
             </div>
-
             <div class="example-card">
-              <p class="meta">Emne: Pakkelevering</p>
+              <p class="meta">
+                <i class="fa-solid fa-box"></i> «Pakkelevering»
+              </p>
               <p>
-                «Vi prøvde å levere pakken din» — vedlegg inneholder et dokument
-                som krever makroer.
+                «Vi prøvde å levere pakken din» — vedlegg inneholder et
+                Word-dokument som ber om å aktivere makroer for å se
+                leveringsdetaljer.
               </p>
             </div>
           </div>
@@ -168,18 +202,17 @@
       <!-- QUIZ -->
       <section id="quiz" class="section">
         <div class="container">
-          <h2>Quiz: Er dette phishing?</h2>
-          <p>
-            Velg riktig svar. Du får umiddelbar forklaring etter hvert spørsmål.
+          <div class="section-label">Test deg selv</div>
+          <h2>Quiz: Phishing eller ikke?</h2>
+          <p class="section-intro">
+            Tre scenarioer. Du får en forklaring etter hvert svar.
           </p>
 
-          <div id="quiz-container" class="quiz">
-            <!-- Questions inserted by JS -->
-          </div>
+          <div id="quiz-container" class="quiz"></div>
 
           <div id="quiz-result" class="quiz-result" aria-live="polite" hidden>
             <p id="result-text"></p>
-            <button id="quiz-restart" class="btn">Prøv igjen</button>
+            <button id="quiz-restart" class="btn primary">Prøv igjen</button>
           </div>
         </div>
       </section>
@@ -187,18 +220,31 @@
       <!-- CHECKLIST -->
       <section id="checklist" class="section alt">
         <div class="container">
-          <h2>Sjekkliste:</h2>
+          <div class="section-label">Ta det med deg</div>
+          <h2>Rask sjekkliste</h2>
+          <p class="section-intro">
+            Fem vaner som gjør deg betraktelig vanskeligere å lure.
+          </p>
+
           <ol class="checklist">
             <li>
-              Sjekk avsenderens e-postadresse nøye (ikke bare avsendernavn).
+              <strong>Sjekk e-postadressen</strong> — ikke bare avsendernavnet.
             </li>
-            <li>Hold musepekeren over lenken for å se destinasjons-URL.</li>
             <li>
-              Logg inn via tjenestens offisielle nettside, ikke via
+              <strong>Hold pekeren over lenker</strong> og se på
+              destinasjons-URL.
+            </li>
+            <li>
+              <strong>Gå til den offisielle siden</strong> direkte, ikke via
               e-postlenker.
             </li>
-            <li>Ikke åpne vedlegg fra ukjente avsendere.</li>
-            <li>Aktiver tofaktorautentisering (2FA) der det er mulig.</li>
+            <li>
+              <strong>Ikke åpne ukjente vedlegg</strong> — ring avsender om du
+              er usikker.
+            </li>
+            <li>
+              <strong>Aktiver tofaktor (2FA)</strong> på alle viktige kontoer.
+            </li>
           </ol>
 
           <div class="download-row">
@@ -211,11 +257,14 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <p>Laget av Vennela Sharma — All rights reserved. © 2025</p>
+      <div class="container footer-inner">
+        <p>
+          Laget av <strong>Vennela Sharma</strong> COPYRIGHT © 2026
+        </p>
       </div>
     </footer>
 
     <script src="script.js"></script>
   </body>
 </html>
+
